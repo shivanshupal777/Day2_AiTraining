@@ -10,4 +10,4 @@ class EmployeeLeave(Base):
     leave_type = Column(String(50), nullable=False)
     number_of_days = Column(Integer, nullable=False)
     approval_status = Column(String(20), default="Pending", nullable=False)
- 
+    
